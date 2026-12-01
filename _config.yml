@@ -1,0 +1,6 @@
+title: "Linux Command Cheat Sheet: Essential Commands by Task, With Examples"
+description: "Linux command cheat sheet organized by task, with working examples: files, find and grep, text processing, permissions, processes, disk usage, networking, SSH and rsync, archives, apt/dnf/pacman, systemd and journalctl, cron, troubleshooting recipes."
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap

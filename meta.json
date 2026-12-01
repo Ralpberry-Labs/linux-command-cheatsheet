@@ -1,0 +1,5 @@
+{
+  "description": "Linux command cheat sheet organized by task, with working examples: files, find and grep, text processing, permissions, processes, disk usage, networking, SSH and rsync, archives, apt/dnf/pacman, systemd and journalctl, cron, troubleshooting recipes.",
+  "topics": ["linux", "linux-commands", "linux-cheatsheet", "bash", "shell", "command-line", "terminal", "sysadmin", "devops", "ubuntu", "systemd", "ssh", "cheatsheet"],
+  "pages": true
+}
